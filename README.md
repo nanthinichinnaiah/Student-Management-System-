@@ -16,10 +16,10 @@ A simple Python project to manage student attendance.
 py attendance_tracker.py
 
 ## Menu
-1. Add Student - Pudhu student-a add pannalam
-2. Mark Attendance - Present / Absent mark pannalam
-3. View Attendance - Ella student attendance-um paakalam
-4. Exit - Veliya varalam
+1. Add Student - Add a new student
+2. Mark Attendance - Mark as Present / Absent
+3. View Attendance - View all student attendance
+4. Exit - Exit the program
 
 ## Created By
-Nanthini
+Nanthini Chinniah
